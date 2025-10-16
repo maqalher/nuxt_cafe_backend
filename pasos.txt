@@ -1,0 +1,38 @@
+npm init adonisjs@latest backend
+    API Starter Kit
+    Access Token
+    MYSQL
+
+correr
+npm run dev
+
+crear bd y agregar al .env
+DB_DATABASE=cafenuxt
+
+ejecutar migracion
+node ace migration:run
+
+para refrescar
+node ace migration:refresh
+
+crear migracion
+node ace make:migration products
+
+crear modelo
+node ace make:model Product
+
+crear controlador
+node ace make:controller Product --api
+
+listar rutas
+node ace list:routes
+
+crear Order
+node ace make:model Order -m
+node ace make:controller Order --api
+
+crear Auth
+node ace make:controller Auth -s register login logout me
+
+cambios en migracion
+node ace migration:run
